@@ -1,0 +1,3 @@
+/home/danil/Nodejs_proj/CMakeFiles/test.dir
+/home/danil/Nodejs_proj/CMakeFiles/edit_cache.dir
+/home/danil/Nodejs_proj/CMakeFiles/rebuild_cache.dir
